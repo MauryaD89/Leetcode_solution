@@ -31,6 +31,7 @@ My LeetCode solutions and problem-solving practice.
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/MauryaD89/Leetcode_solution/tree/master/2351-first-letter-to-appear-twice) |
 ## Counting
 |  |
@@ -63,6 +64,7 @@ My LeetCode solutions and problem-solving practice.
 | [0238-product-of-array-except-self](https://github.com/MauryaD89/Leetcode_solution/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/MauryaD89/Leetcode_solution/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/MauryaD89/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/MauryaD89/Leetcode_solution/tree/master/0496-next-greater-element-i) |
 | [0622-design-circular-queue](https://github.com/MauryaD89/Leetcode_solution/tree/master/0622-design-circular-queue) |
@@ -81,6 +83,7 @@ My LeetCode solutions and problem-solving practice.
 | [0189-rotate-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/MauryaD89/Leetcode_solution/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/MauryaD89/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/MauryaD89/Leetcode_solution/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/MauryaD89/Leetcode_solution/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -89,6 +92,7 @@ My LeetCode solutions and problem-solving practice.
 | ------- |
 | [0035-search-insert-position](https://github.com/MauryaD89/Leetcode_solution/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/MauryaD89/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
@@ -120,6 +124,7 @@ My LeetCode solutions and problem-solving practice.
 | ------- |
 | [0141-linked-list-cycle](https://github.com/MauryaD89/Leetcode_solution/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 ## Enumeration
 |  |
 | ------- |
@@ -241,4 +246,8 @@ My LeetCode solutions and problem-solving practice.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/MauryaD89/Leetcode_solution/tree/master/0075-sort-colors) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
