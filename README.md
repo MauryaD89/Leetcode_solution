@@ -48,6 +48,7 @@ My LeetCode solutions and problem-solving practice.
 | [0053-maximum-subarray](https://github.com/MauryaD89/Leetcode_solution/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/MauryaD89/Leetcode_solution/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/MauryaD89/Leetcode_solution/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/MauryaD89/Leetcode_solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MauryaD89/Leetcode_solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MauryaD89/Leetcode_solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -72,6 +73,7 @@ My LeetCode solutions and problem-solving practice.
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MauryaD89/Leetcode_solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/MauryaD89/Leetcode_solution/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/MauryaD89/Leetcode_solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/MauryaD89/Leetcode_solution/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/MauryaD89/Leetcode_solution/tree/master/0160-intersection-of-two-linked-lists) |
@@ -92,6 +94,7 @@ My LeetCode solutions and problem-solving practice.
 | ------- |
 | [0049-group-anagrams](https://github.com/MauryaD89/Leetcode_solution/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/MauryaD89/Leetcode_solution/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/MauryaD89/Leetcode_solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/MauryaD89/Leetcode_solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MauryaD89/Leetcode_solution/tree/master/0217-contains-duplicate) |
@@ -226,8 +229,13 @@ My LeetCode solutions and problem-solving practice.
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/MauryaD89/Leetcode_solution/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/MauryaD89/Leetcode_solution/tree/master/0075-sort-colors) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/MauryaD89/Leetcode_solution/tree/master/0070-climbing-stairs) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/MauryaD89/Leetcode_solution/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
