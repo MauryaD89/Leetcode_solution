@@ -66,6 +66,7 @@ My LeetCode solutions and problem-solving practice.
 | [0349-intersection-of-two-arrays](https://github.com/MauryaD89/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/MauryaD89/Leetcode_solution/tree/master/0496-next-greater-element-i) |
 | [0622-design-circular-queue](https://github.com/MauryaD89/Leetcode_solution/tree/master/0622-design-circular-queue) |
+| [0628-maximum-product-of-three-numbers](https://github.com/MauryaD89/Leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/MauryaD89/Leetcode_solution/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
 |  |
@@ -100,6 +101,7 @@ My LeetCode solutions and problem-solving practice.
 | [0217-contains-duplicate](https://github.com/MauryaD89/Leetcode_solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/MauryaD89/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
+| [0628-maximum-product-of-three-numbers](https://github.com/MauryaD89/Leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
 ## Math
 |  |
 | ------- |
@@ -112,6 +114,7 @@ My LeetCode solutions and problem-solving practice.
 | [0202-happy-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/MauryaD89/Leetcode_solution/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/MauryaD89/Leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
