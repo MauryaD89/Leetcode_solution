@@ -42,6 +42,7 @@ My LeetCode solutions and problem-solving practice.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/MauryaD89/Leetcode_solution/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/MauryaD89/Leetcode_solution/tree/master/0035-search-insert-position) |
@@ -73,6 +74,7 @@ My LeetCode solutions and problem-solving practice.
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MauryaD89/Leetcode_solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/MauryaD89/Leetcode_solution/tree/master/0031-next-permutation) |
@@ -97,6 +99,7 @@ My LeetCode solutions and problem-solving practice.
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/MauryaD89/Leetcode_solution/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/MauryaD89/Leetcode_solution/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/MauryaD89/Leetcode_solution/tree/master/0075-sort-colors) |
