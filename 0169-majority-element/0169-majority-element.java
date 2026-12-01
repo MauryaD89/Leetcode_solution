@@ -5,10 +5,11 @@ class Solution {
 
        for(int num:nums){
         if(count==0){
-            candidate=num;
+        candidate=num;
         }
-        if(candidate==num){
-            count++;
+        
+        if(num==candidate){
+        count++;
         }else{
             count--;
         }
