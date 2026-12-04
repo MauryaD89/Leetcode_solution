@@ -28,6 +28,7 @@ My LeetCode solutions and problem-solving practice.
 | [0049-group-anagrams](https://github.com/MauryaD89/Leetcode_solution/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/MauryaD89/Leetcode_solution/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/MauryaD89/Leetcode_solution/tree/master/0242-valid-anagram) |
+| [0796-rotate-string](https://github.com/MauryaD89/Leetcode_solution/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MauryaD89/Leetcode_solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/MauryaD89/Leetcode_solution/tree/master/2351-first-letter-to-appear-twice) |
 ## Bit Manipulation
@@ -262,4 +263,8 @@ My LeetCode solutions and problem-solving practice.
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0014-longest-common-prefix) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/MauryaD89/Leetcode_solution/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
