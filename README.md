@@ -15,6 +15,7 @@ My LeetCode solutions and problem-solving practice.
 | [0202-happy-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/MauryaD89/Leetcode_solution/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/MauryaD89/Leetcode_solution/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/MauryaD89/Leetcode_solution/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/MauryaD89/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/MauryaD89/Leetcode_solution/tree/master/0496-next-greater-element-i) |
@@ -26,6 +27,7 @@ My LeetCode solutions and problem-solving practice.
 | [0020-valid-parentheses](https://github.com/MauryaD89/Leetcode_solution/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/MauryaD89/Leetcode_solution/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/MauryaD89/Leetcode_solution/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/MauryaD89/Leetcode_solution/tree/master/0242-valid-anagram) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MauryaD89/Leetcode_solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/MauryaD89/Leetcode_solution/tree/master/2351-first-letter-to-appear-twice) |
 ## Bit Manipulation
@@ -108,6 +110,7 @@ My LeetCode solutions and problem-solving practice.
 | [0088-merge-sorted-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/MauryaD89/Leetcode_solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/MauryaD89/Leetcode_solution/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/MauryaD89/Leetcode_solution/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/MauryaD89/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MauryaD89/Leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
