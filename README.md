@@ -22,6 +22,7 @@ My LeetCode solutions and problem-solving practice.
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/MauryaD89/Leetcode_solution/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/MauryaD89/Leetcode_solution/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/MauryaD89/Leetcode_solution/tree/master/0205-isomorphic-strings) |
@@ -42,6 +43,7 @@ My LeetCode solutions and problem-solving practice.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/MauryaD89/Leetcode_solution/tree/master/0031-next-permutation) |
@@ -253,4 +255,8 @@ My LeetCode solutions and problem-solving practice.
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0287-find-the-duplicate-number) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
