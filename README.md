@@ -106,6 +106,7 @@ My LeetCode solutions and problem-solving practice.
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/MauryaD89/Leetcode_solution/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/MauryaD89/Leetcode_solution/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/MauryaD89/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
@@ -131,6 +132,7 @@ My LeetCode solutions and problem-solving practice.
 | [0009-palindrome-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/MauryaD89/Leetcode_solution/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/MauryaD89/Leetcode_solution/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/MauryaD89/Leetcode_solution/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/MauryaD89/Leetcode_solution/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/MauryaD89/Leetcode_solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0189-rotate-array) |
@@ -290,4 +292,8 @@ My LeetCode solutions and problem-solving practice.
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MauryaD89/Leetcode_solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/MauryaD89/Leetcode_solution/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
