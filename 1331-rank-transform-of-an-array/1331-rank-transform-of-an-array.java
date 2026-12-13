@@ -7,19 +7,19 @@ class Solution {
        }
 
        Arrays.sort(a);
-
-       int rank=1;
-       for(int i=0;i<a.length;i++){
+      int rank=1;
+      for(int i=0;i<a.length;i++){
         if(!map.containsKey(a[i])){
             map.put(a[i],rank);
             rank++;
         }
-       }
-       int[] ans=new int[a.length];
+      }
+      int[] res=new int[a.length];
 
-       for(int i=0;i<ans.length;i++){
-        ans[i]=map.get(arr[i]);
-       }
-       return ans;
+      for(int i=0;i<res.length;i++){
+        res[i]=map.get(arr[i]);
+      }
+
+      return res;
     }
 }
