@@ -92,6 +92,7 @@ My LeetCode solutions and problem-solving practice.
 | [0724-find-pivot-index](https://github.com/MauryaD89/Leetcode_solution/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/MauryaD89/Leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/MauryaD89/Leetcode_solution/tree/master/1004-max-consecutive-ones-iii) |
 | [1331-rank-transform-of-an-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/1331-rank-transform-of-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/MauryaD89/Leetcode_solution/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
@@ -124,6 +125,7 @@ My LeetCode solutions and problem-solving practice.
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/MauryaD89/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
+| [1004-max-consecutive-ones-iii](https://github.com/MauryaD89/Leetcode_solution/tree/master/1004-max-consecutive-ones-iii) |
 ## Sorting
 |  |
 | ------- |
@@ -274,6 +276,7 @@ My LeetCode solutions and problem-solving practice.
 | [0724-find-pivot-index](https://github.com/MauryaD89/Leetcode_solution/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/MauryaD89/Leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/MauryaD89/Leetcode_solution/tree/master/1004-max-consecutive-ones-iii) |
 ## Quicksort
 |  |
 | ------- |
@@ -329,4 +332,5 @@ My LeetCode solutions and problem-solving practice.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MauryaD89/Leetcode_solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0930-binary-subarrays-with-sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0930-binary-subarrays-with-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/MauryaD89/Leetcode_solution/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
