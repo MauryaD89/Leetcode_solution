@@ -94,6 +94,7 @@ My LeetCode solutions and problem-solving practice.
 | [0974-subarray-sums-divisible-by-k](https://github.com/MauryaD89/Leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/MauryaD89/Leetcode_solution/tree/master/1004-max-consecutive-ones-iii) |
 | [1331-rank-transform-of-an-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/1331-rank-transform-of-an-array) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MauryaD89/Leetcode_solution/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/MauryaD89/Leetcode_solution/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
 |  |
@@ -277,6 +278,7 @@ My LeetCode solutions and problem-solving practice.
 | [0930-binary-subarrays-with-sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/MauryaD89/Leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/MauryaD89/Leetcode_solution/tree/master/1004-max-consecutive-ones-iii) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MauryaD89/Leetcode_solution/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Quicksort
 |  |
 | ------- |
@@ -333,4 +335,5 @@ My LeetCode solutions and problem-solving practice.
 | [0003-longest-substring-without-repeating-characters](https://github.com/MauryaD89/Leetcode_solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0930-binary-subarrays-with-sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/MauryaD89/Leetcode_solution/tree/master/1004-max-consecutive-ones-iii) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MauryaD89/Leetcode_solution/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
