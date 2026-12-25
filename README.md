@@ -64,6 +64,7 @@ My LeetCode solutions and problem-solving practice.
 | [0035-search-insert-position](https://github.com/MauryaD89/Leetcode_solution/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/MauryaD89/Leetcode_solution/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/MauryaD89/Leetcode_solution/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/MauryaD89/Leetcode_solution/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/MauryaD89/Leetcode_solution/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/MauryaD89/Leetcode_solution/tree/master/0075-sort-colors) |
@@ -254,6 +255,7 @@ My LeetCode solutions and problem-solving practice.
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/MauryaD89/Leetcode_solution/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Divide and Conquer
 |  |
@@ -336,4 +338,8 @@ My LeetCode solutions and problem-solving practice.
 | [0930-binary-subarrays-with-sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/MauryaD89/Leetcode_solution/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MauryaD89/Leetcode_solution/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
