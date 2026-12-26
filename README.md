@@ -84,6 +84,7 @@ My LeetCode solutions and problem-solving practice.
 | [0215-kth-largest-element-in-an-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/MauryaD89/Leetcode_solution/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/MauryaD89/Leetcode_solution/tree/master/0238-product-of-array-except-self) |
+| [0240-search-a-2d-matrix-ii](https://github.com/MauryaD89/Leetcode_solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/MauryaD89/Leetcode_solution/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0287-find-the-duplicate-number) |
@@ -127,6 +128,7 @@ My LeetCode solutions and problem-solving practice.
 | [0069-sqrtx](https://github.com/MauryaD89/Leetcode_solution/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/MauryaD89/Leetcode_solution/tree/master/0162-find-peak-element) |
+| [0240-search-a-2d-matrix-ii](https://github.com/MauryaD89/Leetcode_solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/MauryaD89/Leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
@@ -267,6 +269,7 @@ My LeetCode solutions and problem-solving practice.
 | [0053-maximum-subarray](https://github.com/MauryaD89/Leetcode_solution/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/MauryaD89/Leetcode_solution/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0215-kth-largest-element-in-an-array) |
+| [0240-search-a-2d-matrix-ii](https://github.com/MauryaD89/Leetcode_solution/tree/master/0240-search-a-2d-matrix-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -348,4 +351,5 @@ My LeetCode solutions and problem-solving practice.
 | [0048-rotate-image](https://github.com/MauryaD89/Leetcode_solution/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/MauryaD89/Leetcode_solution/tree/master/0240-search-a-2d-matrix-ii) |
 <!---LeetCode Topics End-->
