@@ -41,6 +41,7 @@ My LeetCode solutions and problem-solving practice.
 | [0796-rotate-string](https://github.com/MauryaD89/Leetcode_solution/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/MauryaD89/Leetcode_solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/MauryaD89/Leetcode_solution/tree/master/2351-first-letter-to-appear-twice) |
+| [3894-traffic-signal-color](https://github.com/MauryaD89/Leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -168,6 +169,7 @@ My LeetCode solutions and problem-solving practice.
 | [0204-count-primes](https://github.com/MauryaD89/Leetcode_solution/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MauryaD89/Leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
+| [3894-traffic-signal-color](https://github.com/MauryaD89/Leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -267,6 +269,7 @@ My LeetCode solutions and problem-solving practice.
 | ------- |
 | [0054-spiral-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/MauryaD89/Leetcode_solution/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/MauryaD89/Leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
