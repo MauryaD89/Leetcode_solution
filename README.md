@@ -99,6 +99,7 @@ My LeetCode solutions and problem-solving practice.
 | [0930-binary-subarrays-with-sum](https://github.com/MauryaD89/Leetcode_solution/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/MauryaD89/Leetcode_solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/MauryaD89/Leetcode_solution/tree/master/1004-max-consecutive-ones-iii) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/MauryaD89/Leetcode_solution/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1331-rank-transform-of-an-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/1331-rank-transform-of-an-array) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MauryaD89/Leetcode_solution/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/MauryaD89/Leetcode_solution/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -256,6 +257,7 @@ My LeetCode solutions and problem-solving practice.
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MauryaD89/Leetcode_solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/MauryaD89/Leetcode_solution/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/MauryaD89/Leetcode_solution/tree/master/0198-house-robber) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/MauryaD89/Leetcode_solution/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Greedy
 |  |
 | ------- |
@@ -355,4 +357,5 @@ My LeetCode solutions and problem-solving practice.
 | [0073-set-matrix-zeroes](https://github.com/MauryaD89/Leetcode_solution/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/MauryaD89/Leetcode_solution/tree/master/0240-search-a-2d-matrix-ii) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/MauryaD89/Leetcode_solution/tree/master/1277-count-square-submatrices-with-all-ones) |
 <!---LeetCode Topics End-->
