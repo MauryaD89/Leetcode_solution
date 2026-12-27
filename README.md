@@ -10,6 +10,7 @@ My LeetCode solutions and problem-solving practice.
 | [0003-longest-substring-without-repeating-characters](https://github.com/MauryaD89/Leetcode_solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/MauryaD89/Leetcode_solution/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/MauryaD89/Leetcode_solution/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/MauryaD89/Leetcode_solution/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/MauryaD89/Leetcode_solution/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/MauryaD89/Leetcode_solution/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/MauryaD89/Leetcode_solution/tree/master/0160-intersection-of-two-linked-lists) |
@@ -68,6 +69,7 @@ My LeetCode solutions and problem-solving practice.
 | [0054-spiral-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/MauryaD89/Leetcode_solution/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/MauryaD89/Leetcode_solution/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/MauryaD89/Leetcode_solution/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/MauryaD89/Leetcode_solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/MauryaD89/Leetcode_solution/tree/master/0088-merge-sorted-array) |
@@ -350,6 +352,7 @@ My LeetCode solutions and problem-solving practice.
 | ------- |
 | [0048-rotate-image](https://github.com/MauryaD89/Leetcode_solution/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/MauryaD89/Leetcode_solution/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/MauryaD89/Leetcode_solution/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/MauryaD89/Leetcode_solution/tree/master/0240-search-a-2d-matrix-ii) |
 <!---LeetCode Topics End-->
