@@ -1,17 +1,20 @@
 class Solution {
     public boolean isPalindrome(int x) {
-
-        if(x<0){
-            return false;
-        }
-        int original=x;
-        int sum=0;
-      while(x!=0){
-        int digit=x%10;
-        sum=sum*10+digit;
-        x=x/10;
+      if(x<0){
+        return false;
+      }
+      int reverse=0;
+      int original=x;
+      while(original!=0){
+        int temp=original%10;
+        reverse=reverse*10+temp;
+       original=original/10;
       }
 
-      return sum==original;
+      if(x==reverse){
+        return true;
+      }
+
+      return false;
     }
 }
