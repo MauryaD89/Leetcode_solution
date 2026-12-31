@@ -168,6 +168,7 @@ My LeetCode solutions and problem-solving practice.
 | [0202-happy-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/MauryaD89/Leetcode_solution/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
+| [0507-perfect-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MauryaD89/Leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [3894-traffic-signal-color](https://github.com/MauryaD89/Leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Floyd's Cycle Finding Algorithm
