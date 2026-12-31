@@ -170,6 +170,7 @@ My LeetCode solutions and problem-solving practice.
 | [0268-missing-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MauryaD89/Leetcode_solution/tree/master/0628-maximum-product-of-three-numbers) |
+| [3099-harshad-number](https://github.com/MauryaD89/Leetcode_solution/tree/master/3099-harshad-number) |
 | [3894-traffic-signal-color](https://github.com/MauryaD89/Leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Floyd's Cycle Finding Algorithm
 |  |
